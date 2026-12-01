@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Engine">
+      <UniqueIdentifier>{af227867-c907-4ed9-b9ac-969eb9319146}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine Draw Utils">
+      <UniqueIdentifier>{cd4ae2ee-be47-432a-8dec-4f48057d77a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\Header">
+      <UniqueIdentifier>{a9f32db3-749c-4426-b796-1c408467ddd1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\Core">
+      <UniqueIdentifier>{f4916506-48b8-411b-bdf4-d0b92e7d2e69}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="window.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="input.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="mouse_drag.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="object_draw.c">
+      <Filter>Engine Draw Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="space_partitioning_draw.c">
+      <Filter>Engine Draw Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="collision.c">
+      <Filter>Engine\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="globals.c">
+      <Filter>Engine\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="object.c">
+      <Filter>Engine\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="space_partitioning.c">
+      <Filter>Engine\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="tools.c">
+      <Filter>Engine\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="world.c">
+      <Filter>Engine\Core</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="window.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="input.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="mouse_drag.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="object_draw.h">
+      <Filter>Engine Draw Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="space_partitioning_draw.h">
+      <Filter>Engine Draw Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="collision.h">
+      <Filter>Engine\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="data_types.h">
+      <Filter>Engine\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="globals.h">
+      <Filter>Engine\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="object.h">
+      <Filter>Engine\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="space_partitioning.h">
+      <Filter>Engine\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="tools.h">
+      <Filter>Engine\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="world.h">
+      <Filter>Engine\Header</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
