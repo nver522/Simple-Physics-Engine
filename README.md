@@ -19,14 +19,6 @@ On Windows, the project is a Visual Studio 2022 solution that gets raylib throug
 
 2. Open `physics_engine/physics_engine.sln`, pick the x64 configuration and press F5 to build and run.
 
-### Other platforms
-
-The code is C with raylib as its only dependency. On Linux, with raylib installed, something like this should work:
-
-```bash
-cd physics_engine/physics_engine
-cc *.c -o physics_engine -lraylib -lm
-```
 ## Controls
 
 Left click and drag to grab a shape and pull it around. The drag acts like a spring, so it applies both force and torque.
