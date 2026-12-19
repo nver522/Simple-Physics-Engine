@@ -4,7 +4,7 @@ A 2D rigid-body physics engine written from scratch in C. Collision detection, c
 
 Bodies can be any convex polygon, and collisions use the Separating Axis Theorem with impulse-based response, so off-center hits make shapes spin.
 
-https://github.com/user-attachments/assets/f59cfcfc-4dba-4358-bca7-31c2a6f1c9a2
+https://github.com/user-attachments/assets/b4ef4859-7b44-4dff-ab4a-a06a5ac1ab45
 
 ## Building
 
